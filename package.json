@@ -1,9 +1,9 @@
 {
-  "name": "11-ass",
+  "name": "assignment-11",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/yogeshglory23/ass11.git",
+  "homepage": "https://github.com/yogeshglory23/ass-11.git",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
